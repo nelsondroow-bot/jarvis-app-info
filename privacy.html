@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy | Jarvis Ecom Command Centre</title>
+<style>body{max-width:760px;margin:48px auto;padding:0 24px;font:18px/1.6 system-ui,sans-serif;color:#173c34}a{color:#1d6253}</style>
+<main>
+<p><a href="index.html">Jarvis Ecom Command Centre</a></p>
+<h1>Privacy policy</h1>
+<p>Updated December 4, 2026. This policy describes the current PC reporting application.</p>
+<h2>Data used</h2>
+<p>The application retrieves store identity, reporting currency and time zone, aggregate Shopify sales and order counts, product performance and variant inventory. With administrator authorization, it retrieves Google Ads account identity, reporting currency, time zone and spend for the selected account and date. The current reporting workflow does not request individual customer records.</p>
+<h2>Purpose and permissions</h2>
+<p>Data is used to display ecommerce and advertising reports to the administrator. Google's Ads authorization scope allows viewing and managing advertising accounts and data. The implemented Jarvis reporting integration makes reporting requests for the administrator's selected account.</p>
+<h2>Storage and access</h2>
+<p>The PC dashboard listens on the local loopback interface. People and processes with access to that PC may be able to access it. Application secrets and the Google refresh token are stored in the administrator's Windows Credential Manager. Short-lived access tokens are held in the application process. Provider data is rendered in the dashboard. Any reports the administrator saves remain under the administrator's control.</p>
+<p>Background supervisor logs record startup, exit and retry events. They do not intentionally retain provider responses, access tokens or application secrets. Business reporting figures and credentials are excluded from the shared source repository.</p>
+<h2>Sharing and service providers</h2>
+<p>The application sends authenticated requests to Shopify and Google to retrieve the authorized reports. Google account credentials used for signing in are entered on Google's own pages. The application does not sell Google user data or use it for advertising targeting. Google and Shopify operate their own services under their respective policies.</p>
+<h2>Retention and disconnection</h2>
+<p>The administrator can revoke Jarvis access through Google Account permissions and manage the Shopify app installation through Shopify Admin. Local application credentials remain in Windows Credential Manager until deliberately removed. Saved reports and operational logs remain on the PC until removed or, for supervisor logs, rotated. Revocation stops future authorized retrieval but does not delete reports already saved by the administrator.</p>
+<h2>Questions</h2>
+<p>Contact the application administrator using the support email shown on Jarvis's Google consent screen. For a connected business store, use your existing authorized contact with that administrator.</p>
+</main>
+</html>
